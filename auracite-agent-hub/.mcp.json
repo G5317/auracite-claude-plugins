@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "auracite": {
+      "type": "http",
+      "url": "https://auracite.de/mcp/rpc"
+    }
+  }
+}
