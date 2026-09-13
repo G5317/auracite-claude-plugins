@@ -35,6 +35,9 @@ The `auracite-agent-hub` plugin bundles an MCP connector plus an `ai-visibility`
 Ask things like *"How does my brand show up across ChatGPT and Google for my top queries?"* and Claude
 answers from your real AuraCite data — no invented numbers.
 
+Still comparing options? The [2026 GEO tool comparison](https://auracite.de/content/comparison/best-geo-tools-2026.html)
+puts 12 AI‑visibility tools side by side — engines covered, pricing, evidence quality.
+
 ## Privacy & security
 
 - OAuth (auth‑code + PKCE); the plugin is **read‑only** by default.
@@ -44,6 +47,7 @@ answers from your real AuraCite data — no invented numbers.
 ## Links
 
 - Product: <https://auracite.de>
+- Compare: [GEO tool comparison 2026 (12 tools)](https://auracite.de/content/comparison/best-geo-tools-2026.html)
 - Plugin details: [`auracite-agent-hub`](./auracite-agent-hub/README.md)
 
 © AuraCite. Proprietary connector for the AuraCite SaaS.
